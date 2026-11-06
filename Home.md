@@ -4,13 +4,13 @@
 
 ## Table of Contents
 
-1. [[Project Description](https://chatgpt.com/c/6aebd758-f198-83e9-8330-5e881b4cc8ba#project-description)](#project-description)
-2. [[Project Overview](https://chatgpt.com/c/6aebd758-f198-83e9-8330-5e881b4cc8ba#project-overview)](#project-overview)
-3. [[Main Features](https://chatgpt.com/c/6aebd758-f198-83e9-8330-5e881b4cc8ba#main-features)](#main-features)
-4. [[Project Objectives](https://chatgpt.com/c/6aebd758-f198-83e9-8330-5e881b4cc8ba#project-objectives)](#project-objectives)
-5. [[Target Users](https://chatgpt.com/c/6aebd758-f198-83e9-8330-5e881b4cc8ba#target-users)](#target-users)
-6. [[Documentation Navigation](https://chatgpt.com/c/6aebd758-f198-83e9-8330-5e881b4cc8ba#documentation-navigation)](#documentation-navigation)
-7. [[Credits](https://chatgpt.com/c/6aebd758-f198-83e9-8330-5e881b4cc8ba#credits)](#credits)
+1. [Project Description](#project-description)
+2. [Project Overview](#project-overview)
+3. [Main Features](#main-features)
+4. [Project Objectives](#project-objectives)
+5. [Target Users](#target-users)
+6. [Documentation Navigation](#documentation-navigation)
+7. [Credits](#credits)
 
 ## Project Description
 
@@ -63,9 +63,9 @@ Users can receive helpful suggestions about watering, lighting, and general plan
 
 Explore the other project documentation pages:
 
-- [[Installation](https://chatgpt.com/c/Installation)](Installation) – Project requirements and setup instructions.
-- [[Usage](https://chatgpt.com/c/Usage)](Usage) – How to use the planned gardening application.
-- [[Contributing](https://chatgpt.com/c/Contributing)](Contributing) – Contribution guidelines and credits.
+- [Installation](Installation) – Project requirements and setup instructions.
+- [Usage](Usage) – How to use the planned gardening application.
+- [Contributing](Contributing) – Contribution guidelines and credits.
 
 ## Credits
 
