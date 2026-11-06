@@ -106,6 +106,13 @@ Explore the project documentation:
 ---
 
 **BloomByte Technologies – Making indoor plant care smarter and easier.**
-## Footer
 
-© 2026 BloomByte Technologies. All rights reserved.
+
+
+
+
+
+
+
+
+
