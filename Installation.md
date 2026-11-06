@@ -4,8 +4,6 @@
 
 BloomByte Technologies is a smart gardening application designed to help users manage their indoor plants.
 
-This guide explains the planned setup and installation process.
-
 ## 2. System Requirements
 
 - Computer or mobile device.
@@ -16,20 +14,16 @@ This guide explains the planned setup and installation process.
 
 ## 3. Getting the Project Files
 
-To access the project files:
-
-1. Visit the BloomByte Technologies GitHub repository.
+1. Open the BloomByte Technologies GitHub repository.
 2. Click the Code button.
 3. Copy the repository URL.
 4. Open Terminal.
-5. Run the following command:
+5. Run these commands:
 
 ```bash
-git clone YOUR-REPOSITORY-URL
+git clone https://github.com/Novian333/VCC_3.git
+cd VCC_3
 ```
-
-Replace YOUR-REPOSITORY-URL with the actual repository address.
-
 ## 4. Open the Project
 
 1. Open the downloaded project folder.
@@ -51,6 +45,13 @@ Project configuration instructions will be added as development progresses.
 
 For assistance, refer to the project documentation.
 
+## Wiki Navigation
+
+- [Home](Home)
+- [Installation](Installation)
+- [Usage](Usage)
+- [Contributing](Contributing)
+
 ---
 
-**BloomByte Technologies – Making indoor plant care smarter and easier.**
+© 2026 BloomByte Technologies. All rights reserved.
